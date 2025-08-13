@@ -1,0 +1,17 @@
+\begin{figure}[H]
+        \caption{}
+        \label{}
+        {
+        \centering
+        \scriptsize
+        \begin{tabular}{|L|L|P{70mm}|}
+                \hline
+                Nombre & Tipo Dato & Descripción \\
+                \hline
+                \\ 
+                \hline
+        \end{tabular}
+        }
+\end{figure}
+
+
